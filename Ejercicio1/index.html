@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <title>Ejercicio1</title>
+    </head>
+    <body>
+
+        <h3>Agregar Tareas</h2>
+        <input type="text" placeholder="Ingresa la tarea" id="input">
+        <button id="guardar" onclick="guardar()">agregar</button><br>
+    
+        <h3>Visualizacion de Tareas</h3>
+        <p id="tarea"></p><br>
+
+        <h3>Eliminar tarea</h3>
+        <select id="seleccion">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+        </select>
+        <button id="eliminar" onclick="eliminar()">Eliminar</button><br>
+
+        <h3>Actualizar Tarea</h3>
+        <p>Escoje la tarea a actualizar</p>
+        <select id="selec">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+        </select>
+        <input type="text" placeholder="Ingresa la Modificacion" id="texto">
+        <button id="actualizar" onclick="actualizar()">actualizar</button><br>
+
+
+        <h3>Tareas Restantes</h3>
+        <p id="restantes"></p>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
